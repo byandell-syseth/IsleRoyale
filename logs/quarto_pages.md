@@ -1,6 +1,6 @@
-# GitHub Pages Publishing Plan (`peterson1977`)
+# GitHub Pages Publishing Plan (`IsleRoyale`)
 
-Plan to graduate `peterson1977` from a Simple repository to a cleanly organized Quarto Documentation website published automatically to GitHub Pages.
+Plan to graduate `IsleRoyale` from a Simple repository to a cleanly organized Quarto Documentation website published automatically to GitHub Pages.
 
 ## Decisions
 

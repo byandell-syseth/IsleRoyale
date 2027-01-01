@@ -14,7 +14,7 @@ project:
 
 website:
   title: "Isle Royale Wolf–Moose Reports (Peterson 1977)"
-  repo-url: https://github.com/byandell-syseth/peterson1977
+  repo-url: https://github.com/byandell-syseth/IsleRoyale
   navbar:
     left:
       - text: "Home"

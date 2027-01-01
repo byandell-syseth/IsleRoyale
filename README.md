@@ -1,4 +1,4 @@
-# peterson1977
+# IsleRoyale
 
 Quarto website, RevealJS slide summary, and structured datasets for the Isle Royale wolf–moose ecosystem, covering Rolf O. Peterson (1977) and the long-term pack record (1959–2026).
 

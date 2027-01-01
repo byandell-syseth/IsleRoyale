@@ -1,4 +1,4 @@
-# Repository Design Audit — `peterson1977`
+# Repository Design Audit — `IsleRoyale`
 
 ## Archetype Summary
 
@@ -8,7 +8,7 @@
 ## Annotated Folder Layout
 
 ```text
-peterson1977/
+IsleRoyale/
 ├── _quarto.yml                 # Quarto website config (output-dir: _site)
 ├── index.qmd                   # Site landing page
 ├── custom.scss                 # RevealJS presentation theme

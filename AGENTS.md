@@ -1,7 +1,7 @@
-# AGENTS.md — peterson1977
+# AGENTS.md — IsleRoyale
 
 ## Context
-- **Repository**: `peterson1977` — Quarto documentation website, RevealJS slides, and structured datasets for the Isle Royale wolf–moose ecosystem (Peterson 1977 and 1959–2026 pack studies).
+- **Repository**: `IsleRoyale` — Quarto documentation website, RevealJS slides, and structured datasets for the Isle Royale wolf–moose ecosystem (Peterson 1977 and 1959–2026 pack studies).
 - **Key Files & Directories**: `_quarto.yml`, `index.qmd`, `custom.scss`, `reports/` (`wolf_pack_report.qmd`, `peterson-1977.qmd`, `isle_royale.qmd`), `data/` (tidy CSV datasets), `images/` (figures), `logs/` (figure prompts and publishing plan), `DESIGN.md`, and `.github/workflows/publish.yml`. Local `pdfs/` (`*.pdf`) and `_site/` are gitignored.
 
 ## Role
