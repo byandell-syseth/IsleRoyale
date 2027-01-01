@@ -10,7 +10,7 @@ Published via GitHub Actions (`.github/workflows/publish.yml`) from `_quarto.yml
 - [**Isle Royale Wolf Pack Report**](reports/wolf_pack_report.qmd): Quarto HTML report covering pack history, territory sizes, composition, movement, predation, mortality, environmental shocks, self-organized criticality, and hex-grid modelling notes, with TOC and verified external links/DOIs.
 - [**Peterson (1977) Summary Deck**](reports/peterson-1977.qmd): Quarto RevealJS presentation summarizing Rolf O. Peterson (1977), *Wolf Ecology and Prey Relationships on Isle Royale* (styled with [`custom.scss`](custom.scss)).
 - [**Isle Royale Case Study Guide**](reports/isle_royale.qmd): Quarto case-study guide and 1980–2019 empirical census benchmark figure for the `ewing` predator–prey model.
-- [**Watershed & Hex-Grid Exploration**](watershed/README.md): Earlier Python (`watershed/royale_python.qmd`) and R (`watershed/royale_r.qmd`) geospatial/hex-grid exploration migrated from [`byandell-envsys/isleRoyale`](https://github.com/byandell-envsys/isleRoyale); ongoing work continues in [`byandell-envsys/watershed`](https://github.com/byandell-envsys/watershed).
+- [**Watershed & Hex-Grid Exploration**](reports/watershed.qmd): Earlier Python ([`reports/royale_python.qmd`](reports/royale_python.qmd)) and R ([`reports/royale_r.qmd`](reports/royale_r.qmd)) geospatial/hex-grid exploration migrated from [`byandell-envsys/isleRoyale`](https://github.com/byandell-envsys/isleRoyale); ongoing work continues in [`byandell-envsys/watershed`](https://github.com/byandell-envsys/watershed). See [`reports/README.md`](reports/README.md) for the full report index.
 
 ## Structured Data (`data/`)
 
@@ -20,7 +20,7 @@ Published via GitHub Actions (`.github/workflows/publish.yml`) from `_quarto.yml
 - [`data/population_selected_years.csv`](data/population_selected_years.csv): Selected winter wolf and moose counts (1959–2026).
 - [`data/quantitative_values.csv`](data/quantitative_values.csv): Consolidated table of quantitative pack, territory, movement, predation, mortality, and environment parameters.
 - [`data/wolf_moose.csv`](data/wolf_moose.csv): Annual wolf and moose winter counts (1980–2019).
-- [`data/shapefiles/`](data/shapefiles/): Extracted Isle Royale polygon shapefile (`isleroyale.shp` and sidecars) used by `watershed/` notebooks. Large NOAA shoreline tiles (`N45W090*`) remain local-only under gitignored `data/raw/`.
+- [`data/shapefiles/`](data/shapefiles/): Extracted Isle Royale polygon shapefile (`isleroyale.shp` and sidecars) used by `reports/royale_*.qmd`. Large NOAA shoreline tiles (`N45W090*`) remain local-only under gitignored `data/raw/`.
 
 ## Figures, Design & Logs
 
@@ -28,7 +28,7 @@ Published via GitHub Actions (`.github/workflows/publish.yml`) from `_quarto.yml
 - [`DESIGN.md`](DESIGN.md): Repository architecture and deployment boundary audit.
 - [`logs/draw_figures.md`](logs/draw_figures.md): Generalized prompts for regenerating report figures from `data/*.csv`.
 - [`logs/quarto_pages.md`](logs/quarto_pages.md): Plan for organizing and publishing this Quarto site on GitHub Pages.
-- [`logs/watershed_merge.md`](logs/watershed_merge.md): Provenance and file-mapping log for merging `byandell-envsys/isleRoyale` into `watershed/`.
+- [`logs/watershed_merge.md`](logs/watershed_merge.md): Provenance and file-mapping log for merging `byandell-envsys/isleRoyale` into `reports/`.
 
 ## Rendering Locally
 

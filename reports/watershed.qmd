@@ -1,4 +1,6 @@
-# Watershed & Hexagonal Grid Exploration
+---
+title: "Watershed & Hexagonal Grid Exploration"
+---
 
 Earlier geospatial and hexagonal-grid exploration migrated from the archived [`byandell-envsys/isleRoyale`](https://github.com/byandell-envsys/isleRoyale) repository. Ongoing watershed and hexagonal-grid tooling from this exploration now lives in [`byandell-envsys/watershed`](https://github.com/byandell-envsys/watershed).
 

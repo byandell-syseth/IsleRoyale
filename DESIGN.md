@@ -12,14 +12,14 @@ IsleRoyale/
 ├── _quarto.yml                 # Quarto website config (output-dir: _site)
 ├── index.qmd                   # Site landing page
 ├── custom.scss                 # RevealJS presentation theme
-├── reports/                    # Content Quarto documents
+├── reports/                    # Content Quarto documents & index
+│   ├── README.md               # Folder index of reports, slides, and watershed notebooks
 │   ├── wolf_pack_report.qmd    # Isle Royale wolf pack report (HTML + TOC)
 │   ├── peterson-1977.qmd       # Peterson (1977) RevealJS slide deck
-│   └── isle_royale.qmd         # Isle Royale ewing case study & census figure
-├── watershed/                  # Earlier hex-grid/watershed exploration (→ byandell-envsys/watershed)
-│   ├── README.md               # Curated ethology & hex-grid references + overlay PNGs
-│   ├── royale_python.qmd       # Python landmapy/geohexgrid/h3 notebook (execute: enabled: false)
-│   └── royale_r.qmd            # R dggridR/sf hex-grid notebook (execute: enabled: false)
+│   ├── isle_royale.qmd         # Isle Royale ewing case study & census figure
+│   ├── watershed.qmd           # Watershed & hex-grid references + overlay PNGs (→ byandell-envsys/watershed)
+│   ├── royale_python.qmd       # Python landmapy/geohexgrid/h3 notebook (engine: markdown)
+│   └── royale_r.qmd            # R dggridR/sf hex-grid notebook (engine: markdown)
 ├── data/                       # Tidy UTF-8 CSV datasets (6 files) + shapefiles/ (tracked) + raw/ (gitignored)
 ├── images/                     # Monograph, report, and census PNG figures
 ├── logs/                       # Figure-generation prompts and publishing plan
