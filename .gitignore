@@ -56,3 +56,4 @@ src/*.dll
 
 # PDFs for now
 *.pdf
+*.html

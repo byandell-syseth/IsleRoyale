@@ -1,0 +1,10 @@
+pack_winter,wolves,winter_range_km2,approx_hex_cells,km2_per_wolf,travel_km_per_day
+"West 1971","8–10","274.0",381,27.5,"9.0"
+"West 1972","8","246.4",342,30.8,"9.5"
+"West 1973","8","327.1",454,40.9,"15.1"
+"West 1974","12","327.1",454,27.3,"not available"
+"East 1972","8–10","247.5",344,24.6,"10.5"
+"East 1973","13","252.4",351,19.4,"13.5"
+"East 1974","16","302.2",420,18.9,"9.8"
+"Your West Pack assignment",NA,"about 351",488,NA,NA
+"Your East Pack assignment",NA,"about 311",432,NA,NA

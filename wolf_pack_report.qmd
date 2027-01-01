@@ -1,0 +1,328 @@
+---
+title: "What do we know about Isle Royale's wolf packs?"
+subtitle: "Pack history, composition, movement, predation, mortality and environmental shocks, with notes on self-organized criticality and the hex-grid moose–wolf model"
+author: "Prepared for Jim Barbieri"
+date: "2026-12-29"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    embed-resources: true
+    smooth-scroll: true
+    link-external-newwindow: true
+---
+
+*Companion to the moose spatial report of December 28, 2026. Research only: no datasets were downloaded, and no code or pack files were changed. See also the local summary of [Peterson (1977)](peterson-1977.qmd) and the [Isle Royale case study](isle_royale/isle_royale.md).*
+
+::: {.callout-note appearance="simple"}
+## Summary in plain language
+
+- **The number of packs has ranged from one to five.** From 1959 to the mid-1960s there was essentially one large pack of 15–26 wolves, which began to split in 1965–66. A second pack, the East Pack, formed in 1971, and a third, the Middle Pack, in 1974–75. In 1978–81 there were four or five packs, and the population peaked at 50 wolves in 1980. After canine parvovirus (1980–82) the population fell to 14, and pack numbers rose and fell between one and four until the population collapsed to 2 wolves in 2016–18. After 19 wolves were brought to the island in 2018–19, three packs formed again. In winter 2026 there were 37 wolves in three packs: West (at least 13), East (at least 12) and Northeast (at least 12).
+- **Your two-pack division matches the 1970s well.** The winter ranges of the West and East Packs in 1971–74 were 246–327 km², about 340–455 hex cells each at 0.72 km² per cell. Your West Pack (488 cells) and East Pack (432 cells) are of the same order, a little larger because they divide almost the whole grid. In the 1970s the two ranges overlapped by 6% of the island in 1973 and 16% in 1974, mainly because the East Pack moved into West Pack ground. Later years had one, three or four packs, so a fixed two-pack map is a snapshot, not a constant.
+- **Packs are families built around one breeding pair.** A pack is usually an alpha male and alpha female, their pups and yearlings, and sometimes older offspring. Usually only one litter is born per pack, in late April. Litter sizes observed in the 1970s were 2–7 pups. Pups were 15–33% of the population in 2019–22. Long-term average annual wolf mortality is about 25%.
+- **In winter a pack travels about 10 km a day on average** (range of yearly means about 9–15 km/day in 1971–74), which is roughly 12–20 cell widths of about 0.75 km. That average includes days spent feeding at a kill. On days when the pack was travelling, Mech measured about 50 km/day, and the longest known distance in 24 hours was about 72 km. Packs kill a moose about every 3–5.5 days in winter, and travel about 33–42 km between kills. Wolves follow shorelines, lake chains and ice along the shore, especially in deep snow.
+- **In summer the pack is tied to a den and then to rendezvous sites.** Pups are born in late April and moved to rendezvous sites in late June or early July. The East Pack in 1973 used successive rendezvous sites for 11 to at least 48 days, 1.0–6.7 km apart. Summer food is mostly beaver and moose calves.
+- **The main cause of death for adult wolves is other wolves.** Killing between packs recurs throughout the record, often when a pack invades a neighbour's territory and kills its alpha wolves. Other causes are starvation and old age, canine parvovirus (1980–82), inbreeding (bone deformities), and drowning in flooded mine shafts (three wolves in late 2011).
+- **Environmental shocks changed the system several times:** parvovirus (wolves 50 → 14 in 1980–82), the severe winter and winter ticks of 1996 (moose about 2,400 → 500), the immigrant "Old Gray Guy" in 1997, fewer ice bridges as the climate warmed, and the inbred collapse to 2 wolves by 2016.
+- **Self-organized criticality (SOC).** The record shows large, abrupt changes, but each big crash has an identified cause: disease, weather and parasites, inbreeding, or human reintroduction. The published analyses explain the fluctuations by predation, density dependence, climate and rare events with long-lasting effects ("historical contingency"). *I found no study that tested Isle Royale for SOC or a power-law distribution of changes.* With only 63 yearly changes, the data cannot establish or rule out a heavy tail. The evidence fits ordinary environmentally and demographically driven boom-and-bust dynamics better than SOC, but it does not disprove SOC.
+:::
+
+## 1. Pack history: which packs, when, how large, and where {#pack-history}
+
+### 1.1 Timeline of named packs {#timeline}
+
+Pack names are reused. "West Pack II", "East Pack II", "East Pack III" and "Middle Pack II" are later packs given the names of earlier ones in the same part of the island. The annual reports spell the 2008 pack "Paduka" (not "Paduqua"). Winter counts are from the [annual reports](https://isleroyalewolf.org) unless noted. Older scanned reports have imperfect text, so some pack sizes could not be read reliably; these are marked *not recovered*.
+
+*Data: [`data/pack_timeline.csv`](data/pack_timeline.csv)*
+
+| Winters | Packs and groups | Sizes and events | Island total (wolves) |
+| :--- | :--- | :--- | :--- |
+| 1959–1964 | One large pack | 15–17 wolves in 1959–63; 22 in 1964. In the first three years it travelled over the whole island; later it was usually restricted to the south-western two-thirds (Peterson 1977, pp. 36–37). | 20–26 |
+| 1965–1966 | Large pack plus a pack of five | 1965: a pack of five, believed split from the large pack. 1966: large pack initially 15, three left; alpha male apparently killed by other wolves in March 1966; largest group afterwards 8 (Peterson 1977, pp. 36–37). | 26–28 |
+| 1967–1968 | Several groups; "Black Pack" | 1967: packs of six and seven in the centre/south-west, a pack of four at the north-east end; in February a "Black Pack" of seven including four black wolves, apparently from Ontario. 1968: pack of six with two black wolves at the west end; "Big Pack" of seven. The Big Pack later became the West Pack. | 22 |
+| 1971 | West (Big) Pack, duos, singles | West Pack usually 7–9, up to 10; ranged over the south-west third, north-east as far as the middle of Siskiwit Lake. Three duos and four singles. | 20 |
+| 1972 | West Pack, East Pack, Malone Bay trio | East Pack established in summer 1971 from wolves already on the island (no ice bridge that winter): alpha pair plus six similar wolves presumed pups. West 7+1, East 10, trio 3, singles 2. | 23 |
+| 1973 | West, East | West 8, East 13. | 24 |
+| 1974 | West, East, Todd duo | West 12, East 16, duo 2, single 1. West Pack split in February 1974 into units of 4, 3, 3 and 1, later reunited as 8. East Pack trespassed into West Pack territory (see [1.3](#overlap-shifts)). | 31 |
+| 1975–1977 | East, West, Middle | Middle Pack formed from the Todd duo, which raised a litter in 1974. 1975: East 18, West 10, Middle an adult pair plus five pups; at least 41. 1976: East 17, West 9, Middle 4 plus an adjacent group of 3; 44. 1977: East 13; 34. East Pack 1972–77: 10, 13, 16, 18, 17, 13 (Annual Report 1976–77, Table 6). | 41, 44, 34 |
+| 1978–1980 | East, Middle, West, Southwest Pack; Harvey Lake pack from 1980 | 1978: four packs, including a Southwest Pack of seven; western packs overlapped considerably. 1980: SW Pack, Middle 14, East 10, Harvey Lake pack, a north-east group, a Siskiwit Bay duo and singles. Individual sizes for 1979 *not recovered*. | 40, 43, 50 |
+| 1981–1982 | Collapse (canine parvovirus) | 1981: 30 wolves in five packs of 2–8; East fell from 10 to 8, Middle from 14 to about 7. 1982: 14 wolves; only one pack larger than two, the "Gang of Four", which claimed almost the whole island; 3 pairs and 4 singles. Mean pack size fell from 10.3 (1979) to 2.5 (1982). | 30, 14 |
+| 1983–1988 | West Pack II, Harvey Lake Pack, East Pack II | 1983: Gang of Four became West Pack II (7), Harvey Lake Pack 6, Daisy Farm duo became East Pack II; considerable overlap. 1984: Harvey Lake alpha female killed by West Pack II. 1985: WPII 10, HLP fell 6 → 3, EPII rose 5 → 7. 1986: HLP lost its territory to EPII. 1987: WPII 11 → 8; EPII 5 → 4; HLP remnant of 3 attacked, alpha male killed. 1988: EPII and WPII divided the island along traditional lines; WPII 6, EPII a pair. | 23, 24, 22, 20, 16, 12 |
+| 1989–1993 | West Pack II, 450 Pack, 550 Pack | 1989: WPII 3; two radio-collared females and a male formed another pack in the middle. 1990: WPII a pair; 450 Pack 5. 1991: largest pack 4 (450 Pack). 1992: 450 Pack 5, WPII 2, loners 3. 1993: 450 Pack 7, 550 Pack 2, WPII 2. | 12, 15, 12, 12, 13 |
+| 1994–1999 | East Pack III, Middle Pack II, West Pack II; Northwest Pack (1997) | 1994: EPIII 9, MPII 6, WPII 2. 1995: 6, 3, 2 plus a duo. 1996: 4, 7, 3. 1997: 6, 9, 3, new Northwest Pack 3. 1998: 5, 4, 2, north-east duo 2. 1999: 10+1, 10, 2, singles 2. Middle Pack grew after the immigrant male "Old Gray Guy" arrived in 1997. | 17, 16, 22, 24, 14, 25 |
+| 2000–2007 | Middle Pack II, East Pack III, Chippewa Harbor Pack | 2000: Middle Pack took over West Pack terrain, up to 12; East 10; Middle claimed 75% of the island and about half the moose. 2001: East 6, Middle 6, east-end trio 3. 2002: the east-end trio became the Chippewa Harbor Pack (5); East 6, Middle 4. 2003: East 3, Middle 7, CHP 6. 2004: 6, 12, 10. 2005: 9, 11, 7. 2006: 9, 13, 8. 2007: 6, 8, 7. | 29, 19, 17, 19, 29, 30, 30, 21 |
+| 2008–2011 | Middle, Chippewa Harbor, East, Paduka | 2008: East 5, CHP 5, Middle 8, Paduka 4 (a pair that mated and raised two pups in 2007), loner 1. 2009: East Pack down to its alpha female and a new alpha male; the alpha female died in the den in April 2009 giving birth to 8 pups; East and Paduka went extinct, leaving CHP and Middle. 2010: CHP 9, Middle 7. 2011: CHP 9, Middle 4; in late February 2011 CHP killed the Middle Pack alpha male. Late 2011: CHP alpha male and two pack mates drowned in a flooded mine shaft. | 23, 24, 19, 16 |
+| 2012–2018 | Remnants | 2012: CHP 6, west-end duo 2, loner 1. 2013: CHP trio 3, west-end trio 3, loners 2. 2014: West Pack 6; total 9. 2015: 3 wolves. 2016–2018: 2 wolves, a closely related male–female pair (M183 and F193). | 9, 8, 9, 3, 2, 2, 2 |
+| 2019–2021 | Reintroduced wolves; western trio, eastern pair | 19 wolves translocated September 2018–September 2019. March 2019: 15. 2020: likely 12, possibly 14; four social groups, of which two held secure territories: a trio on the western half and a bonded pair on the eastern half. | 15, 14 (2020) |
+| 2022–2024 | West, East, Middle, Northeast | 2022: eastern pack at least 13, western pack most likely 13; 28. 2023: East 11, West 5, three groups of at least three, loners; 31. 2024: West at least 4, Middle 7, East 13, Northeast at least 5, one lone wolf; 30 (short two-week survey). | 28, 31, 30 |
+| 2026 | West, East, Northeast | Minimums West 13, East 12, Northeast 12; each pack had at least three pups born April 2025. No winter count in 2025. | 37 |
+
+*Island totals are the winter counts in the series described in [section 6.4](#population-record) (project series 1959–1979, NPS table 1980–2026). Pack sizes are as stated in the annual report for that winter.*
+
+### 1.2 Territory sizes {#territory-sizes}
+
+The best measured pack ranges are Peterson's winter ranges for 1971–74 ([Peterson 1977](https://npshistory.com/series/science/11/), Tables 12–13, p. 90). Cell counts below divide the area by 0.72 km² per hex cell, as in your brief. (The moose report used 0.71 km², the mean area computed from the cell corners; the difference is about 1%.)
+
+*Data: [`data/territory_sizes.csv`](data/territory_sizes.csv)*
+
+| Pack, winter | Wolves | Winter range (km²) | Approx. hex cells | km² per wolf | Travel (km/day) |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| West 1971 | 8–10 | 274.0 | 381 | 27.5 | 9.0 |
+| West 1972 | 8 | 246.4 | 342 | 30.8 | 9.5 |
+| West 1973 | 8 | 327.1 | 454 | 40.9 | 15.1 |
+| West 1974 | 12 | 327.1 | 454 | 27.3 | *not available* |
+| East 1972 | 8–10 | 247.5 | 344 | 24.6 | 10.5 |
+| East 1973 | 13 | 252.4 | 351 | 19.4 | 13.5 |
+| East 1974 | 16 | 302.2 | 420 | 18.9 | 9.8 |
+| Your West Pack assignment | — | about 351 | 488 | — | — |
+| Your East Pack assignment | — | about 311 | 432 | — | — |
+
+Other territory figures:
+
+- [Mech (1966)](https://npshistory.com/series/fauna/7/) estimated the large pack's home range at 105 square miles (about 272 km², about 378 cells) if it used half the island, or 210 square miles (about 544 km²) if the whole island. The large pack travelled over the whole island, but most activity was on about half of it.
+- In 2000 the Middle Pack claimed about 75% of the island area and about half the moose (Annual Report 1999–00): about 408 km², about 567 cells.
+- Territory shares in 2003–2005 (Annual Report 2004–05, Table 1): Middle 62% of the island (about 468 cells), Chippewa Harbor 25% (about 189 cells), East 10% (about 76 cells). The shares of moose were 53%, 27% and 20%. The East Pack's breeding pair scent-marked a territory of only 20 square miles (about 52 km², about 72 cells).
+- *No published territory areas in km² were found for the packs of the 1980s–2010s or for the packs formed after the 2018–19 reintroduction.* [Sovie et al. (2026)](https://doi.org/10.1111/csp2.70363) show 95% local-convex-hull home ranges from GPS collars (their Figure 2) but give no areas in the text.
+
+### 1.3 Overlap, shifts and trespass {#overlap-shifts}
+
+- **1972**: about 9% of the island was used by neither main pack. **1973**: the two ranges overlapped on 6% of the island. **1974**: overlap 16%, mainly because the East Pack moved into traditional West Pack territory. The East Pack's territory increased from 1972 to 1974; the West Pack's showed no consistent trend (Peterson 1977, p. 88).
+- **February 1974 trespass**: the East Pack had never been seen west of Siskiwit Lake. On 12 February its tracks reached Mud Lake; on 15 February it crossed the former boundary into Siskiwit Bay; on 16 February it killed a moose at Houghton Point. On 19 February a female pup that was not an East Pack member was found dead, evidently killed by the East Pack. The pack turned back after meeting West Pack scent marks (Peterson 1977).
+- **1978**: the western packs "overlapped considerably". **1983**: "considerable overlap" among the three new packs.
+- **Takeovers**: in 1986 East Pack II took over the Harvey Lake Pack's territory; in 2000 the Middle Pack took over West Pack terrain; in 2011 the Chippewa Harbor Pack invaded the Middle Pack's territory and killed its alpha male, after which the Middle Pack disbanded.
+- After reintroduction, two packs formed in 2019 and "breeding pairs and home-range boundaries" were "stable from 2019 through winter 2023"; a third pack formed in the north-east in 2022 ([Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)).
+
+## 2. Pack composition: age, sex, breeding, pups and lone wolves {#pack-composition}
+
+- **Structure.** A pack is a family: usually one breeding (alpha) pair, pups of the year, yearlings and sometimes older offspring or unrelated joiners. Usually only one litter is born per pack (Peterson 1977). Minimum numbers of breeding pairs in 1971–74 were 2, 3, 2 and 4 (Peterson 1977, Table 11).
+- **Litters and pups.** Peterson (1977, Table 16): 1970, 1 litter, 2 pups in the West Pack the following winter; 1971, 2 litters, probably 6 pups in the East Pack; 1972, 2 litters, 4 pups West and 3 East; 1973, 2 litters, 4 West and 7 East in summer, but only 4 East pups the following winter. Pups are born in late April.
+- **After reintroduction** ([Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)): 3 packs confirmed and 10 litters between September 2018 and September 2023. Two packs formed in 2019 and produced pups in spring 2020; a third pack in the north-east produced pups in 2022 and 2023. Minimum pup counts, 15 October–14 November: 2 (2019), 11 (2020), 9 (2021), 7 (2022). Pups were 15–33% of the population. No breeding was detected in the western pack in 2023, and none in the West Pack in April 2023 (Annual Report 2023–24). At least three litters were born in April 2023 (Middle, East, Northeast).
+- **Recruitment.** The long-term average wolf recruitment rate is 28% (1970–2011); it was 25% in 2022–23, 38% in 2013–14 and 10% in 2014–15, among the lowest recorded (annual reports).
+- **Sex.** Only occasional counts exist. In 1990 there were 12 adults, 7 females and 5 males, plus 3 pups. In 1998 there were 14 wolves: six males, five females and three of unknown sex. *No systematic table of age or sex by pack was found.*
+- **Age and lifespan.** The Annual Report 1994–95 says ages at death were estimated for 31 skulls over 36 years, with "mean survival ... about 6 years" and the oldest 11. Skull samples under-represent pups, so this is not a life expectancy at birth. Female 450 was estimated at 11–15 years when she died in 1995. M183, killed in October 2019, was believed to be 11. *No public wolf life table or age distribution by pack exists (as found for the earlier life-table work).*
+- **Survival.** Long-term annual wolf mortality is about 25% (Annual Report 2013–14), with extremes of 42% in 2009–10 and 70% in 2014–15. For the translocated wolves, annual survival was 0.74 (95% CI 0.58–0.94; 26 wolves, 11,988 collar-days; [Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)).
+- **Dispersal.** Yearlings and adults disperse. Examples: a yearling left the 450 Pack before winter 1991; male 430 dispersed from the East Pack at four years of age in spring 1993 into West Pack territory; female 1060 dispersed the day after mating in 2004. *No Isle Royale distribution of dispersal ages was found.*
+- **Lone wolves.** Lone wolves follow packs and scavenge, or live independently, often near territory boundaries. Historically they were typically about 10% of the population (Annual Report 2022–23). In 1971 there were three duos and four singles among 20 wolves; in 1982, 3 pairs and 4 singles among 14.
+
+## 3. Movement: how far a pack travels, and where {#movement}
+
+### 3.1 Winter travel {#winter-travel}
+
+*Data: [`data/winter_travel.csv`](data/winter_travel.csv)*
+
+| Period / pack | Travel | Cell widths per day (÷ 0.75 km) | Source |
+| :--- | :--- | :--- | :--- |
+| Large pack, 4 Feb–7 Mar 1960 | about 277 miles in 31 days, 9 miles/day (about 14.5 km/day). On 22 of the 31 days the wolves fed and did not go far; on the 9 travelling days they averaged 31 miles/day (about 50 km/day). Longest known distance in 24 h about 45 miles (about 72 km). | about 19 (average); about 66 (travelling days); about 96 (maximum) | Mech 1966 |
+| West and East Packs, 1971–74 | 9.0–15.1 km/day (table in [1.2](#territory-sizes)); overall 2,608 km in 234 pack-days, 11.1 km/day | 12–20; 15 | Peterson 1977, Tables 6, 12–13 |
+| Composite, 1971–80 | average pack size 10.5; travel 6.4 miles/day (about 10.3 km/day); 1 kill per 4.3 days | about 14 | Annual Report 1979–80 |
+| Composite, 1971–81 | pack size 10.1; 7,791 km in 738 pack-days, 10.5 km/day | 14 | Annual Report 1980–81 |
+| Composite, 1971–85 | pack size 7.9; 9.6 km/day; kill interval 5.5 days; 41.6 km between kills | 13 | Annual Report 1985–86 |
+| A trio, 1979 | 100 miles (about 161 km) in less than 48 hours | — | Annual Report 1978–79 |
+
+Cell widths are straight-line equivalents. A pack's route wanders, so the number of cells actually entered per day is a modelling choice ([section 8](#quantitative-values)).
+
+### 3.2 Routes, shorelines and snow {#routes-shorelines-snow}
+
+- The main travel routes are chains of lakes, shorelines, old beach lines and bedrock ridges (Peterson 1977).
+- Shelf ice along the shore was continuous in 1972 and 1974, and wolves commonly used the shorelines. There was little shelf ice in 1973 and the wolves travelled onshore; there was none in 1969, and the wolves used the interior extensively despite deep snow (Peterson 1977).
+- Deep, soft snow handicaps wolves; they travel single file in as little as 20–25 cm of snow. In 1971, 41 cm of fresh snow on a 51 cm base prevented interior travel. In 1972, with depths above 75 cm, movements were usually limited to shorelines (Peterson 1977).
+- In winter 2026, wolves and wolf tracks were seen walking along the ice on the north shore. There was an ice bridge to the mainland in late January and the first half of February, but no tracks showed wolves crossing it (Annual Report 2026).
+- Hunting is concentrated near shore: 45% of 325 winter kills in 1959–74 were within 200 m of Lake Superior or Siskiwit Lake (Peterson 1977, p. 44).
+
+### 3.3 Summer: dens and rendezvous sites {#summer-dens}
+
+- Pups are born probably in late April. Dens recorded: the East Pack in 1973 and 1975 used an abandoned beaver lodge, with holes within 20 m of water; the West Pack in 1975 used a hollow white pine log 9 m long (Peterson 1977).
+- Pups are moved from the den in late June or early July. Rendezvous sites are usually near water, often beside bogs. In 1973 there were five rendezvous sites, four East and one West, all by abandoned beaver ponds, ranging from 0.4 ha to a 1 km drainage (Peterson 1977).
+- East Pack 1973, successive rendezvous sites (Peterson 1977, Table 15): mid-June? to 21 July, at least 19 days; 19–29 July, 11 days, 1.0 km from the previous site; about 27–28 July to 23–24 August, 27 days, 4.6 km; 20 August–6 October, 48 days, 6.7 km. Wolves were seen at rendezvous sites as late as October. Seven pups were at the East Pack's second rendezvous in July 1973, and about 11 kg of food per day was estimated to feed them.
+
+### 3.4 GPS results from the reintroduced wolves {#gps-reintroduced}
+
+The wolves brought to the island in 2018–19 and some born there afterwards wore GPS collars that tried for a location every 5 hours ([Sovie et al. 2023](https://doi.org/10.1002/ece3.9873)). [Sovie et al. (2026)](https://doi.org/10.1111/csp2.70363) used these locations for home ranges. One wolf left the island across an ice bridge in January 2019 (Sovie et al. 2026, citing [Orning et al. 2020](https://doi.org/10.1656/045.027.0410)). *I found no published daily travel distance, step length or territory area in km² from these GPS collars.* Orning et al. (2020, *Northeastern Naturalist* 27:701–708) could be read only as an abstract.
+
+## 4. Predation: kill rates, prey choice, handling and scavenging {#predation}
+
+- **Early winters.** The large pack killed on average one moose every 3 days during the winter study periods. Consumption was 9.7 lb per wolf per day in 1960 and 13.9 lb in 1961 (Mech 1966). Of 25 observations, the distance between kills averaged 26.5 miles (about 42.6 km), maximum 67 miles.
+- **1971–74.** Prey obtained was 4.4–10.0 kg per wolf per day, declining over 1971–74; travel between kills was 18.5–54.1 km, averaging 33.0 km (Peterson 1977, Tables 6, 12–13).
+- **Kill interval per pack.** One kill per 4.3 days (1971–80), per 5.0 days (to 1982), per 5.5 days (1971–85) (annual reports 1979–80, 1981–82, 1985–86).
+- **Per wolf, per 100 days.** Long-term winter kill rate about 2 moose per wolf per 100 days. In 2003: East 4, Middle 3, Chippewa Harbor 2. In 2004: packs 2.5–3.4. In 2006: CHP 2.6, East 1.4, Middle 1.2 (annual reports 2002–03 to 2005–06).
+- **Per wolf, per month (recent reports):** 2008: 0.65; 2009: 0.56; 2010: 0.44; 2011: 0.56; 2012: 0.46; 2014: 0.46; 2017: up to 1.4; 2019: about 1.9; 2020: 1.27; 2022: 0.71 (25 moose, 28 wolves, 38 days); 2023: 0.52 (26 moose, 31 wolves, 39 days); 2026: 0.56 (28 moose fed on by 37 wolves over 41 days). Long-term average 0.7 (±0.04 SE). The 2019 rate was 2.5 times the long-term average. Recent reports count carcasses fed on, including scavenged carcasses.
+- **Predation rate (share of moose killed per year):** long-term average 10%; 24% in 2026, among the highest recorded (Annual Report 2026).
+- **Prey age.** Of 310 aged winter kills, 1959–74: calves 111 (35.8%), yearlings 21 (6.8%), prime adults 2–9 years 76 (24.5%), seniors 9+ years 102 (32.9%) (Peterson 1977, Appendix L). In 1971–76, 40% (51 of 128) of winter kills were calves, against 28% (58 of 210) earlier. Wolves test many moose: of 77 moose tested in Mech's study, 6 were killed; in 1972–74, 1 of 38 tested was killed (Peterson 1977).
+- **Summer diet.** In 1973, of 554 scats, beaver was in 75.8% and moose in 69.3%. Before the calf moult, 85.7% of identifiable moose remains were calves; beaver and moose calves made up 90.0% of non-winter food items (Peterson 1977). After reintroduction, of 206 scats from May–October 2019 and 2020, 62% of remains were beaver, 26% moose and 12% other; adult moose were more likely in May and calves peaked from June to mid-July ([Sovie et al. 2023](https://doi.org/10.1002/ece3.9873)).
+- **Handling and scavenging.** Packs spend much time at kills: in 1960, on 22 of 31 days the large pack fed and did not travel far (Mech 1966). Carcass use is greatest when kill rates are lowest (Annual Report 2009–10). Small groups lose more of their kills to scavengers (Annual Report 2021–22). Foxes and ravens scavenge kills; ravens are at virtually all wolf kills (Peterson 1977). *No published Isle Royale figure for handling time in days per kill was found; the kill interval (about 3–5.5 days) includes travel, hunting and feeding.*
+
+## 5. Causes of death {#causes-of-death}
+
+- **Killing by other wolves** is the most frequent known cause for adults. Recorded cases include: 1974, a female pup killed by the East Pack; 1976, the West Pack killed two of a trespassing pack of four; 1980–83, several young adults killed by other wolves; 1984 and 1985, the Harvey Lake alpha female killed by West Pack II; 1986, East Pack II killed a lone wolf near Chickenbone Lake; 1990 and 1993, lone wolves killed by West Pack II; 1999, Middle Pack female 450 probably killed in a territorial fight with the East Pack; 2000, the Middle Pack killed East Pack male 670; 2006 and 2007, the Chippewa Harbor alpha male and alpha female killed (or probably killed) by the East Pack; 2011, the Middle Pack alpha male killed by the Chippewa Harbor Pack; June 2023, a young adult female found dead near Huginnin Cove with wounds consistent with killing by wolves. After reintroduction, of 11 confirmed deaths among 28 collared wolves, 5 were confirmed or suspected killing by other wolves, 4 unknown, and 2 soon after capture or release ([Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)). In 2019–20, wolves killing wolves was the most common cause: four wolves, possibly five (Annual Report 2019–20).
+- **Starvation and old age.** Old, malnourished wolves die; in 2006 the East Pack alpha female was found dead of starvation on a park trail.
+- **Canine parvovirus.** It arrived about 1981, probably carried by a dog (Annual Report 2001–02; [Peterson et al. 1998](https://doi.org/10.2307/1383091)). Wolves fell from 50 (1980) to 30 (1981) to 14 (1982); at least 53 wolves died in 1980–82, and there was no ice bridge, so they did not leave the island (Annual Report 1982–83). The virus disappeared by 1988–89, but the population stayed low until the mid-1990s.
+- **Inbreeding.** [Räikkönen et al. (2009)](https://doi.org/10.1016/j.biocon.2009.01.014) found lumbosacral vertebral anomalies in 58% of Isle Royale wolves and transitional vertebrae in 33% (values from the earlier life-table notes; the paper itself was not re-read). The 2008–09 report notes high and increasing congenital bone deformities. The 2013–14 report describes the Chippewa Harbor matriarch's bad eye as probably a congenital deformity from inbreeding, and notes that her offspring were more closely related than brother and sister. The two wolves left in 2016–18 were closely related.
+- **Drowning in mines.** In late 2011 the Chippewa Harbor alpha male and two pack mates drowned in a flooded historic mine shaft (Annual Reports 2013–14, 2015–16); three of the seven wolves that died in 2011–12 drowned in a mine pit (Annual Report 2012–13).
+- **Birth.** In April 2009 the East Pack alpha female died in the den while giving birth to 8 pups.
+
+## 6. Environmental drivers, shocks and the population record {#environmental-drivers}
+
+### 6.1 Winter severity, snow and the NAO {#winter-severity}
+
+- Long-term average snow depth during the winter study, 1974–2024, is 46.5 cm. In 2026 the average was 56 cm; in 2024 it was 26 cm (Annual Reports 2023–24, 2026). In 1996 snow depths approaching one metre forced moose to the shorelines (Annual Report 1995–96).
+- [Post, Peterson, Stenseth and McLaren (1999, *Nature*)](https://doi.org/10.1038/44814) linked the North Atlantic Oscillation (NAO) to the Isle Royale food chain: low NAO means more severe winters, and severe winters historically led to moose declines through increased predation (as summarized in Annual Report 1999–00).
+- The project overview notes that predation rate was only slightly higher in severe winters and that fluctuations in predation rate were driven more by wolf abundance than by winter severity.
+- Snow depth changes where wolves can travel ([section 3.2](#routes-shorelines-snow)) and where moose gather (moose report, section 3).
+
+### 6.2 Ticks, forage and the 1996 crash {#ticks-forage}
+
+- After a peak of almost 2,500 moose in 1995, the population fell to an estimated 500 after the severe winter of 1996; almost all the losses were from starvation, and winter ticks contributed (Annual Report 1997–98). The [NPS table](https://www.nps.gov/isro/learn/nature/wolf-moose-populations.htm) gives 2,400 (1995), 1,200 (1996) and 500 (1997); the project series gives 2,117, 2,398 and 900. The two sources date the drop differently.
+- Moose with heavier tick burdens (more hair loss) tend to be killed by wolves in greater proportion (2025 report).
+- **Balsam fir**: 39% (n = 647) of tagged fir saplings monitored since 2014 were dead by 2024; terminal leaders grew only 3.5 cm in 2024, against about 20 cm in some years such as 2015 (2025 report). Terminal leaders were browsed on over 80% of saplings in 2019–21 but only 4% in 2024 (Annual Report 2026). Balsam fir is about 50% of the moose winter diet (Annual Report 2026).
+
+### 6.3 Ice bridges and immigration {#ice-bridges}
+
+- Ice bridges formed in about two of three winters in the 1960s but only about one year in ten in the 2000s (Annual Report 2011–12). There was no ice bridge in 2024; in 2026 one connected the island to the mainland in late January and the first half of February.
+- "Old Gray Guy", wolf 93, immigrated from Ontario in 1997, when an ice bridge existed for most of February. He joined the Middle Pack, which grew to 10 by 1999, and his genes spread widely.
+- One translocated wolf left across an ice bridge in January 2019 ([Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)).
+
+### 6.4 Population record, 1959–2026 {#population-record}
+
+![Figure 1. Winter counts of wolves and moose, drawn from published values: the project series (`dsem`) for 1959–1979 and the NPS population table for 1980–2026. No counts in 2021 or 2025. The two sources differ in some overlapping years, especially for moose (for example 1996: NPS 1,200, project series 2,398).](images/wolf_pack_fig1_population_1959_2026.png){#fig-population width="100%"}
+
+*Data: [`data/population_selected_years.csv`](data/population_selected_years.csv) (selected years from the table below; see also [`isle_royale/wolf_moose.csv`](isle_royale/wolf_moose.csv) for 1980–2019)*
+
+| Year | Wolves | Moose | Year | Wolves | Moose | Year | Wolves | Moose |
+| :--- | :---: | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
+| 1959 | 20 | 538 | 1982 | 14 | 700 | 2005 | 30 | 540 |
+| 1964 | 26 | 620 | 1985 | 22 | 1062 | 2006 | 30 | 385 |
+| 1969 | 17 | 1041 | 1988 | 12 | 1653 | 2009 | 24 | 530 |
+| 1971 | 20 | 1183 | 1990 | 15 | 1216 | 2011 | 16 | 515 |
+| 1974 | 31 | 1203 | 1993 | 13 | 1880 | 2012 | 9 | 750 |
+| 1976 | 44 | 1070 | 1995 | 16 | 2400 | 2014 | 9 | 1050 |
+| 1978 | 40 | 845 | 1996 | 22 | 1200 | 2015 | 3 | 1250 |
+| 1980 | 50 | 664 | 1997 | 24 | 500 | 2016–2018 | 2 | 1300, 1600, 1500 |
+| 1981 | 30 | 650 | 2000 | 29 | 850 | 2019 | 15 | 2060 |
+| | | | 2004 | 29 | 750 | 2020 | 14 | 1876 |
+| | | | | | | 2022 | 28 | 1346 |
+| | | | | | | 2023 | 31 | 967 |
+| | | | | | | 2024 | 30 | 840 |
+| | | | | | | 2026 | 37 | 524 |
+
+*Selected years. Over the 66 counted years, wolves ranged from 2 to 50 (mean about 21.5) and moose from 385 to 2,400 (mean about 1,000) in this combined series. The full yearly series is referenced in the original report as `wolf_pack_values.txt`.*
+
+### 6.5 Near-extinction, reintroduction and today {#near-extinction}
+
+- Wolves fell from 16 in 2011 to 9 in 2012, 8 in 2013, 3 in 2015 and 2 in 2016–2018. The decline is attributed mainly to inbreeding depression, compounded by the mine drownings and killing between packs.
+- 19 wolves were translocated from September 2018 to September 2019, from Grand Portage (Minnesota), the Upper Peninsula of Michigan, and Jostle Lake and Michipicoten Island (Ontario).
+- Minimum counts, 15 October–14 April ([Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)): 10 (2019–20), 23 (2020–21), 23 (2021–22), 27 (2022–23). These differ slightly from the NPS winter counts because of different counting windows.
+- A population viability analysis gave a 20-year extinction probability of 0.04 without inbreeding depression and 0.18 with it ([Sovie et al. 2026](https://doi.org/10.1111/csp2.70363)).
+- Winter 2026: 37 wolves, three packs; moose 524, 38% below 840 in 2024 and 75% below the 2019 peak of 2,060; moose recruitment 0%; predation rate 24% (Annual Report 2026).
+
+## 7. Does the record look like self-organized criticality? {#soc}
+
+Per Bak's self-organized criticality ([Bak, Tang & Wiesenfeld 1987](https://doi.org/10.1103/PhysRevLett.59.381)) describes systems that tune themselves to a critical state where small disturbances can trigger cascades of any size, so that event sizes follow a heavy-tailed (power-law) distribution, as in the sandpile model. For Isle Royale the question is whether the population crashes are such cascades, or responses to identifiable outside shocks and to predator–prey feedback.
+
+![Figure 2. Year-to-year changes, $\ln(N_t / N_{t-1})$, computed from the counts in Figure 1 (63 changes each). These are author calculations from the published counts, not a published analysis.](images/wolf_pack_fig2_yearly_log_changes.png){#fig-log-changes width="100%"}
+
+- **Large changes are few and mostly explained.** The standard deviation of the yearly log change is 0.38 for wolves and 0.22 for moose. Wolves changed by more than a factor of $e^{0.5}$ (about 1.65) in 7 of 63 years, and moose in 2. The largest wolf changes are 2019 (+2.01 in log terms, the reintroduction), 2015 (−1.10, the inbred collapse), 1982 (−0.76) and 1981 (−0.51, parvovirus). The largest moose declines are 1997 (−0.88) and 1996 (−0.69), the severe winter and ticks. Each of the biggest drops has a named cause outside ordinary predation dynamics, or a known demographic cause.
+- **The series are strongly autocorrelated**, as expected for populations that change gradually between shocks: lag-1 autocorrelation of log abundance is 0.83 for wolves and 0.84 for moose. Log wolf and log moose counts are negatively correlated (−0.43) over the whole record, consistent with predator–prey coupling, though the shocks complicate this.
+- **Published analyses** attribute the fluctuations to predation, density dependence, climate and rare events. Moose per wolf explains about 53% of the variation in kill rate, and kill rate about 19% of the variation in wolf growth rate (project overview, citing [Vucetich et al. 2002](https://doi.org/10.2307/3072085) and [Vucetich & Peterson 2004](https://doi.org/10.1111/j.0030-1299.2004.13483.x)). Predation is inversely density dependent, with moose per wolf explaining 63% of the variation in predation rate ([Vucetich et al. 2011](https://doi.org/10.1111/j.1365-2656.2011.01855.x)). [Hoy, Peterson and Vucetich (2024)](https://doi.org/10.3389/fevo.2024.1325248) found that "historical contingency" models, in which rare, different events have long-lasting effects, explained over half of the year-to-year variation in predation rate and did as well as or better than most alternatives. [Post et al. (1999)](https://doi.org/10.1038/44814) linked winter climate (NAO) to the food chain.
+- **Assessment.** The record shows abrupt crashes and recoveries, and the possibility that one or both populations could vanish is real: wolves reached 2, and the viability analysis gives 4–18% extinction probability over 20 years. But nothing found here shows the defining signatures of SOC, such as a power-law distribution of event sizes or a system driven to a critical point by its own dynamics. With 63 yearly changes, a heavy tail could not be tested reliably anyway. The more economical description is boom-and-bust dynamics driven by predation, density dependence, weather, parasites, disease, inbreeding and rare events. *I found no paper testing Isle Royale for SOC.* A formal test (for example, fitting the distribution of changes and comparing it with predator–prey models driven by weather) would be needed before saying more.
+
+## 8. Table of quantitative values {#quantitative-values}
+
+Cell counts use 0.72 km² per cell; cell widths use 0.75 km. The full list, with units and status, was referenced as `wolf_pack_values.txt` in the original report.
+
+*Data: [`data/quantitative_values.csv`](data/quantitative_values.csv)*
+
+| Topic | Quantity | Value | Approx. cells | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| Packs | Number of packs at one time, historical range | 1 to 5 | — | Räikkönen et al. 2009, cited by Sovie et al. 2026 |
+| Packs | Long-term average | about 22 wolves in 2 to 3 packs | — | Sovie et al. 2023, citing Peterson & Vucetich 2017 |
+| Packs | Winter 2026 | 37 wolves; West ≥13, East ≥12, Northeast ≥12 | — | Annual Report 2026 |
+| Territory | West Pack winter range 1971–74 | 246.4–327.1 km² | 342–454 | Peterson 1977, Tables 12–13 |
+| Territory | East Pack winter range 1972–74 | 247.5–302.2 km² | 344–420 | Peterson 1977, Tables 12–13 |
+| Territory | Overlap of the two ranges | 6% of island (1973), 16% (1974) | about 45, 121 | Peterson 1977, p. 88 |
+| Territory | Shares 2003–05: Middle / CHP / East | 62% / 25% / 10% of island | about 468 / 189 / 76 | Annual Report 2004–05, Table 1 |
+| Territory | East Pack scent-marked territory | 20 sq mi (about 52 km²) | about 72 | Annual Report 2004–05 |
+| Territory | Your assignment: West / East / unassigned | 488 / 432 / 29 cells | 488 / 432 / 29 | Your pack file |
+| Movement | Mean winter travel, 1971–74 | 11.1 km/day | about 15 cell widths | Peterson 1977, Table 6 |
+| Movement | Mean winter travel, 1971–85 | 9.6 km/day | about 13 cell widths | Annual Report 1985–86 |
+| Movement | Travelling days, 1960 | 31 miles/day (about 50 km/day) | about 66 cell widths | Mech 1966 |
+| Movement | Longest distance in 24 h | about 45 miles (about 72 km) | about 96 cell widths | Mech 1966 |
+| Movement | Distance between rendezvous sites, 1973 | 1.0, 4.6, 6.7 km | about 1–9 | Peterson 1977, Table 15 |
+| Predation | Kill interval per pack | 3 days (about 1960); 4.3–5.5 days (1971–85) | — | Mech 1966; annual reports |
+| Predation | Travel between kills | 33.0 km (1971–74); 41.6 km (1971–85) | about 44–55 cell widths | Peterson 1977; Annual Report 1985–86 |
+| Predation | Kill rate per wolf per month | long-term 0.7; 2026: 0.56 | — | Annual Reports 2019–20, 2026 |
+| Predation | Winter kills that were calves, 1959–74 | 35.8% (111 of 310) | — | Peterson 1977, Appendix L |
+| Composition | Pups as share of population, 2019–22 | 15–33% | — | Sovie et al. 2026 |
+| Composition | Lone wolves, historical share | about 10% | — | Annual Report 2022–23 |
+| Mortality | Annual wolf mortality, long-term | about 25% | — | Annual Report 2013–14 |
+| Mortality | Annual survival, translocated wolves | 0.74 (95% CI 0.58–0.94) | — | Sovie et al. 2026 |
+| Environment | Mean snow depth, 1974–2024 / 2026 | 46.5 cm / 56 cm | — | Annual Report 2026 |
+| Environment | Moose after 1996 winter | about 2,500 (1995) → 500 (1997) | — | Annual Report 1997–98 |
+| Environment | 20-year extinction probability | 0.04 without, 0.18 with inbreeding depression | — | Sovie et al. 2026 |
+
+## 9. Modelling implications for the hex grid (options, not decisions) {#modelling-implications}
+
+These are options suggested by the literature. None is chosen here.
+
+### 9.1 Individual events and pack-level events {#individual-pack-events}
+
+- **Individual events** fit the record well: birth (late April, usually one litter per pack), aging, death (about 25% per year on average, higher in crash years), and dispersal of yearlings and adults. Each wolf could carry pack membership, sex, age and breeding status.
+- **Pack-level events** also fit: movement of the pack as a unit in winter, hunting and kills, scent-marking and defence of territory. The record adds pack-level events that change the pack list itself: formation (a pair that breeds, as with the Todd duo in 1974 or the Paduka pair in 2007), splitting (1965, 1974), takeover of territory, and extinction of a pack (2009, 2011–12).
+- **Lone wolves and pairs** are a third category: they are not packs but make up about 10% of wolves, and pairs can found new packs.
+
+### 9.2 State variables per pack {#state-variables}
+
+- Possible per-pack state: list of members (with age and sex), breeding pair present or not, litter this year, territory as a set of cells, current cell of the pack, days since last kill, and den or rendezvous cell in summer.
+- Age and sex by pack are rarely published, so starting ages would have to be assumed or drawn from a simple age structure (for example pups, yearlings, adults), clearly labelled as an assumption.
+
+### 9.3 Territory as sets of cells {#territory-cells}
+
+- Your West (488) and East (432) sets are close in size to the 1970s winter ranges (342–454 cells). They could serve as the starting territories for a 1970s-like two-pack scenario.
+- Options for change over time: keep territories fixed; allow overlap zones (6–16% of the island in 1973–74, about 45–120 cells); allow a pack to gain cells from a neighbour after a takeover; or allow the number of packs to change between one and five, with territories re-divided. A three-pack layout like 2003–05 (about 62%, 25%, 10%) or 2026 could be a separate scenario.
+
+### 9.4 Pack movement per step {#pack-movement}
+
+- If a step is one day, the average winter displacement is about 10 km, roughly 13–15 cell widths, but this mixes feeding days (little movement) with travelling days (about 50 km, up to about 72 km). One option is two modes: stay near a kill for a few days, then travel several cells. Another is a single daily displacement drawn to match the average.
+- Movement could follow preferred routes: shorelines, lake chains and shore ice, especially in deep snow. Kills are often near shore (45% within 200 m).
+- If the step is longer or shorter than a day, distances scale with the step, but the kill interval (about 3–5.5 days per pack) sets a natural rhythm.
+
+### 9.5 Seasonal switches {#seasonal-switches}
+
+- **Winter (about November–April):** the pack travels and hunts together; moose are the main prey; routes follow shorelines and ice.
+- **Denning (late April–June):** the breeding female and pups stay at a den; other pack members hunt and return.
+- **Rendezvous (late June–October):** pups stay at rendezvous sites that move every few weeks by 1–7 km; summer diet shifts to beaver and moose calves.
+- The 200-day temperature calendar already used in the red scale work could be mapped onto these seasons if a seasonal switch is wanted.
+
+### 9.6 Environment and shocks {#environment-shocks}
+
+- Options: snow depth as a modifier of wolf travel and moose vulnerability; winter severity or NAO as a yearly driver; ticks as a moose health factor; ice bridges allowing rare immigration; disease (parvovirus) as a rare event; inbreeding as a function of relatedness if genetics are tracked.
+- For the SOC question, a model could record the sizes of yearly population changes and compare their distribution with the historical record, without assuming SOC.
+
+## 10. Gaps {#gaps}
+
+- No published territory areas in km² for packs after 1974, or for the packs formed after 2018–19.
+- No published GPS daily travel distances or step lengths for the reintroduced wolves; Orning et al. (2020) was available only as an abstract.
+- No systematic age or sex distribution by pack, and no public wolf life table.
+- No Isle Royale dispersal-age distribution.
+- No published handling time in days per kill.
+- Some pack sizes in 1975–79, 1984 and 2009 could not be read reliably from the scanned reports.
+- No study testing Isle Royale for self-organized criticality.
+- The NPS table and the project series disagree on moose counts in several years, notably 1996.
+
+## Sources {#sources}
+
+1. Mech, L. D. 1966. [*The Wolves of Isle Royale*](https://npshistory.com/series/fauna/7/). Fauna of the National Parks of the United States, Fauna Series 7. Travel distances, home range (Table 7), kill interval, consumption.
+2. Peterson, R. O. 1977. [*Wolf Ecology and Prey Relationships on Isle Royale*](https://npshistory.com/series/science/11/). National Park Service Scientific Monograph Series No. 11. pp. 36–37 (pack history 1959–66), p. 44 (kills near shore), p. 88 (overlap), p. 90 (Tables 12–13, ranges and travel), Tables 6, 10, 11, 15, 16, Appendix L. (Local slide summary: [peterson-1977.qmd](peterson-1977.qmd).)
+3. Ecological Studies of Wolves on Isle Royale, Annual Reports 1958–59 to 2023–24; summer report 2025; Annual Report 2026. Michigan Technological University / Isle Royale Wolf-Moose Project. CC BY-NC-ND: values quoted, figures not reproduced. <https://isleroyalewolf.org>
+4. National Park Service, [Isle Royale wolf and moose population table](https://www.nps.gov/isro/learn/nature/wolf-moose-populations.htm) 1980–2026 (local copy `nps_wolf_moose_populations_1980_2026.csv`; see also [`isle_royale/wolf_moose.csv`](isle_royale/wolf_moose.csv)); project series 1959–2019 (via [`dsem`](https://github.com/James-Thorson-NOAA/dsem), local copy `isle_royale_wolf_moose_1959_2019_dsem.csv`).
+5. Sovie, A. R. et al. 2023. Temporal variation in translocated Isle Royale wolf diet. *Ecology and Evolution* 13:e9873. [doi:10.1002/ece3.9873](https://doi.org/10.1002/ece3.9873).
+6. Sovie, A. R. et al. 2026. Translocation outcomes for the Isle Royale wolf population (*Five-year assessment of wolf translocation to Isle Royale National Park, 2018–2023*). *Conservation Science and Practice* 8:e70363. [doi:10.1111/csp2.70363](https://doi.org/10.1111/csp2.70363).
+7. Orning, E. K. et al. 2020. Emigration and first-year movements of initial wolf translocations to Isle Royale. *Northeastern Naturalist* 27:701–708 (abstract only). [doi:10.1656/045.027.0410](https://doi.org/10.1656/045.027.0410).
+8. Post, E., Peterson, R. O., Stenseth, N. C. & McLaren, B. E. 1999. Ecosystem consequences of wolf behavioural response to climate. *Nature* 401:905–907. [doi:10.1038/44814](https://doi.org/10.1038/44814).
+9. Vucetich, J. A., Peterson, R. O. & Schaefer, C. L. 2002. The effect of prey and predator densities on wolf predation. *Ecology* 83:3003–3013. [doi:10.2307/3072085](https://doi.org/10.2307/3072085). Vucetich, J. A. & Peterson, R. O. 2004. The influence of prey consumption and demographic stochasticity on population growth rate of Isle Royale wolves. *Oikos* 107:309–320. [doi:10.1111/j.0030-1299.2004.13483.x](https://doi.org/10.1111/j.0030-1299.2004.13483.x). Vucetich, J. A. et al. 2011. Predicting prey population dynamics from kill rate, predation rate and predator–prey ratios in three wolf–ungulate systems (inverse density dependence of predation). *Journal of Animal Ecology* 80:1236–1245. [doi:10.1111/j.1365-2656.2011.01855.x](https://doi.org/10.1111/j.1365-2656.2011.01855.x).
+10. Hoy, S. R., Peterson, R. O. & Vucetich, J. A. 2024. A historical contingency hypothesis for population ecology. *Frontiers in Ecology and Evolution* 12. [doi:10.3389/fevo.2024.1325248](https://doi.org/10.3389/fevo.2024.1325248).
+11. Räikkönen, J., Vucetich, J. A., Peterson, R. O. & Nelson, M. P. 2009. Congenital bone deformities and the inbred wolves of Isle Royale. *Biological Conservation* 142:1025–1033 (values via earlier life-table notes). [doi:10.1016/j.biocon.2009.01.014](https://doi.org/10.1016/j.biocon.2009.01.014).
+12. Peterson, R. O., Thomas, N. J., Thurber, J. M., Vucetich, J. A. & Waite, T. A. 1998. Population limitation and the wolves of Isle Royale. *Journal of Mammalogy* 79:828–844 (parvovirus). [doi:10.2307/1383091](https://doi.org/10.2307/1383091).
+13. Bak, P., Tang, C. & Wiesenfeld, K. 1987. Self-organized criticality: an explanation of 1/f noise. *Physical Review Letters* 59:381–384 (concept only). [doi:10.1103/PhysRevLett.59.381](https://doi.org/10.1103/PhysRevLett.59.381).
+14. Companion reports: moose spatial report (December 28, 2026) and prototype moose and wolf life tables, earlier Isle Royale work on this project.
