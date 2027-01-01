@@ -5,16 +5,12 @@ author: "Prepared for Jim Barbieri"
 date: "2026-12-29"
 format:
   html:
-    theme: cosmo
     toc: true
     toc-depth: 3
     toc-location: left
-    embed-resources: true
-    smooth-scroll: true
-    link-external-newwindow: true
 ---
 
-*Companion to the moose spatial report of December 28, 2026. Research only: no datasets were downloaded, and no code or pack files were changed. See also the local summary of [Peterson (1977)](peterson-1977.qmd) and the [Isle Royale case study](isle_royale/isle_royale.md).*
+*Companion to the moose spatial report of December 28, 2026. Research only: no datasets were downloaded, and no code or pack files were changed. See also the local summary of [Peterson (1977)](peterson-1977.qmd) and the [Isle Royale case study](isle_royale.qmd).*
 
 ::: {.callout-note appearance="simple"}
 ## Summary in plain language
@@ -35,7 +31,7 @@ format:
 
 Pack names are reused. "West Pack II", "East Pack II", "East Pack III" and "Middle Pack II" are later packs given the names of earlier ones in the same part of the island. The annual reports spell the 2008 pack "Paduka" (not "Paduqua"). Winter counts are from the [annual reports](https://isleroyalewolf.org) unless noted. Older scanned reports have imperfect text, so some pack sizes could not be read reliably; these are marked *not recovered*.
 
-*Data: [`data/pack_timeline.csv`](data/pack_timeline.csv)*
+*Data: [`data/pack_timeline.csv`](../data/pack_timeline.csv)*
 
 | Winters | Packs and groups | Sizes and events | Island total (wolves) |
 | :--- | :--- | :--- | :--- |
@@ -65,7 +61,7 @@ Pack names are reused. "West Pack II", "East Pack II", "East Pack III" and "Midd
 
 The best measured pack ranges are Peterson's winter ranges for 1971–74 ([Peterson 1977](https://npshistory.com/series/science/11/), Tables 12–13, p. 90). Cell counts below divide the area by 0.72 km² per hex cell, as in your brief. (The moose report used 0.71 km², the mean area computed from the cell corners; the difference is about 1%.)
 
-*Data: [`data/territory_sizes.csv`](data/territory_sizes.csv)*
+*Data: [`data/territory_sizes.csv`](../data/territory_sizes.csv)*
 
 | Pack, winter | Wolves | Winter range (km²) | Approx. hex cells | km² per wolf | Travel (km/day) |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -110,7 +106,7 @@ Other territory figures:
 
 ### 3.1 Winter travel {#winter-travel}
 
-*Data: [`data/winter_travel.csv`](data/winter_travel.csv)*
+*Data: [`data/winter_travel.csv`](../data/winter_travel.csv)*
 
 | Period / pack | Travel | Cell widths per day (÷ 0.75 km) | Source |
 | :--- | :--- | :--- | :--- |
@@ -185,9 +181,9 @@ The wolves brought to the island in 2018–19 and some born there afterwards wor
 
 ### 6.4 Population record, 1959–2026 {#population-record}
 
-![Figure 1. Winter counts of wolves and moose, drawn from published values: the project series (`dsem`) for 1959–1979 and the NPS population table for 1980–2026. No counts in 2021 or 2025. The two sources differ in some overlapping years, especially for moose (for example 1996: NPS 1,200, project series 2,398).](images/wolf_pack_fig1_population_1959_2026.png){#fig-population width="100%"}
+![Figure 1. Winter counts of wolves and moose, drawn from published values: the project series (`dsem`) for 1959–1979 and the NPS population table for 1980–2026. No counts in 2021 or 2025. The two sources differ in some overlapping years, especially for moose (for example 1996: NPS 1,200, project series 2,398).](../images/wolf_pack_fig1_population_1959_2026.png){#fig-population width="100%"}
 
-*Data: [`data/population_selected_years.csv`](data/population_selected_years.csv) (selected years from the table below; see also [`isle_royale/wolf_moose.csv`](isle_royale/wolf_moose.csv) for 1980–2019)*
+*Data: [`data/population_selected_years.csv`](../data/population_selected_years.csv) (selected years from the table below; see also [`data/wolf_moose.csv`](../data/wolf_moose.csv) for 1980–2019)*
 
 | Year | Wolves | Moose | Year | Wolves | Moose | Year | Wolves | Moose |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
@@ -220,7 +216,7 @@ The wolves brought to the island in 2018–19 and some born there afterwards wor
 
 Per Bak's self-organized criticality ([Bak, Tang & Wiesenfeld 1987](https://doi.org/10.1103/PhysRevLett.59.381)) describes systems that tune themselves to a critical state where small disturbances can trigger cascades of any size, so that event sizes follow a heavy-tailed (power-law) distribution, as in the sandpile model. For Isle Royale the question is whether the population crashes are such cascades, or responses to identifiable outside shocks and to predator–prey feedback.
 
-![Figure 2. Year-to-year changes, $\ln(N_t / N_{t-1})$, computed from the counts in Figure 1 (63 changes each). These are author calculations from the published counts, not a published analysis.](images/wolf_pack_fig2_yearly_log_changes.png){#fig-log-changes width="100%"}
+![Figure 2. Year-to-year changes, $\ln(N_t / N_{t-1})$, computed from the counts in Figure 1 (63 changes each). These are author calculations from the published counts, not a published analysis.](../images/wolf_pack_fig2_yearly_log_changes.png){#fig-log-changes width="100%"}
 
 - **Large changes are few and mostly explained.** The standard deviation of the yearly log change is 0.38 for wolves and 0.22 for moose. Wolves changed by more than a factor of $e^{0.5}$ (about 1.65) in 7 of 63 years, and moose in 2. The largest wolf changes are 2019 (+2.01 in log terms, the reintroduction), 2015 (−1.10, the inbred collapse), 1982 (−0.76) and 1981 (−0.51, parvovirus). The largest moose declines are 1997 (−0.88) and 1996 (−0.69), the severe winter and ticks. Each of the biggest drops has a named cause outside ordinary predation dynamics, or a known demographic cause.
 - **The series are strongly autocorrelated**, as expected for populations that change gradually between shocks: lag-1 autocorrelation of log abundance is 0.83 for wolves and 0.84 for moose. Log wolf and log moose counts are negatively correlated (−0.43) over the whole record, consistent with predator–prey coupling, though the shocks complicate this.
@@ -231,7 +227,7 @@ Per Bak's self-organized criticality ([Bak, Tang & Wiesenfeld 1987](https://doi.
 
 Cell counts use 0.72 km² per cell; cell widths use 0.75 km. The full list, with units and status, was referenced as `wolf_pack_values.txt` in the original report.
 
-*Data: [`data/quantitative_values.csv`](data/quantitative_values.csv)*
+*Data: [`data/quantitative_values.csv`](../data/quantitative_values.csv)*
 
 | Topic | Quantity | Value | Approx. cells | Source |
 | :--- | :--- | :--- | :--- | :--- |
@@ -315,7 +311,7 @@ These are options suggested by the literature. None is chosen here.
 1. Mech, L. D. 1966. [*The Wolves of Isle Royale*](https://npshistory.com/series/fauna/7/). Fauna of the National Parks of the United States, Fauna Series 7. Travel distances, home range (Table 7), kill interval, consumption.
 2. Peterson, R. O. 1977. [*Wolf Ecology and Prey Relationships on Isle Royale*](https://npshistory.com/series/science/11/). National Park Service Scientific Monograph Series No. 11. pp. 36–37 (pack history 1959–66), p. 44 (kills near shore), p. 88 (overlap), p. 90 (Tables 12–13, ranges and travel), Tables 6, 10, 11, 15, 16, Appendix L. (Local slide summary: [peterson-1977.qmd](peterson-1977.qmd).)
 3. Ecological Studies of Wolves on Isle Royale, Annual Reports 1958–59 to 2023–24; summer report 2025; Annual Report 2026. Michigan Technological University / Isle Royale Wolf-Moose Project. CC BY-NC-ND: values quoted, figures not reproduced. <https://isleroyalewolf.org>
-4. National Park Service, [Isle Royale wolf and moose population table](https://www.nps.gov/isro/learn/nature/wolf-moose-populations.htm) 1980–2026 (local copy `nps_wolf_moose_populations_1980_2026.csv`; see also [`isle_royale/wolf_moose.csv`](isle_royale/wolf_moose.csv)); project series 1959–2019 (via [`dsem`](https://github.com/James-Thorson-NOAA/dsem), local copy `isle_royale_wolf_moose_1959_2019_dsem.csv`).
+4. National Park Service, [Isle Royale wolf and moose population table](https://www.nps.gov/isro/learn/nature/wolf-moose-populations.htm) 1980–2026 (local copy `nps_wolf_moose_populations_1980_2026.csv`; see also [`data/wolf_moose.csv`](../data/wolf_moose.csv)); project series 1959–2019 (via [`dsem`](https://github.com/James-Thorson-NOAA/dsem), local copy `isle_royale_wolf_moose_1959_2019_dsem.csv`).
 5. Sovie, A. R. et al. 2023. Temporal variation in translocated Isle Royale wolf diet. *Ecology and Evolution* 13:e9873. [doi:10.1002/ece3.9873](https://doi.org/10.1002/ece3.9873).
 6. Sovie, A. R. et al. 2026. Translocation outcomes for the Isle Royale wolf population (*Five-year assessment of wolf translocation to Isle Royale National Park, 2018–2023*). *Conservation Science and Practice* 8:e70363. [doi:10.1111/csp2.70363](https://doi.org/10.1111/csp2.70363).
 7. Orning, E. K. et al. 2020. Emigration and first-year movements of initial wolf translocations to Isle Royale. *Northeastern Naturalist* 27:701–708 (abstract only). [doi:10.1656/045.027.0410](https://doi.org/10.1656/045.027.0410).

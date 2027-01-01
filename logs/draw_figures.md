@@ -1,32 +1,34 @@
-# Prompts to Generate Wolf Pack Report Figures
+# Prompts to Generate Isle Royale Report Figures
 
-Concise prompts for regenerating the figures in [`wolf_pack_report.qmd`](../wolf_pack_report.qmd) from CSV data files using R (`ggplot2`) or Python (`matplotlib`).
-
----
-
-## Data Inputs
-
-- **Primary population series**: [`data/population_selected_years.csv`](../data/population_selected_years.csv) (35 selected years, 1959–2026) and [`isle_royale/wolf_moose.csv`](../isle_royale/wolf_moose.csv) (annual counts, 1980–2019).
-  - *Note*: Figures 1 and 2 in the original report use the complete 66-year combined series (project/`dsem` series for 1959–1979 plus NPS table for 1980–2026, with missing-year gaps at 2021 and 2025). If that full annual CSV is present (e.g., `data/wolf_moose_1959_2026.csv`), point the prompts below to it; otherwise use the available CSVs and note the subset in the subtitle.
-- **Additional report tables**: [`data/territory_sizes.csv`](../data/territory_sizes.csv), [`data/winter_travel.csv`](../data/winter_travel.csv), [`data/pack_timeline.csv`](../data/pack_timeline.csv), and [`data/quantitative_values.csv`](../data/quantitative_values.csv).
+Concise, reusable prompts for regenerating figures across [`reports/`](../reports/wolf_pack_report.qmd) from tidy CSV files in [`data/`](../data/wolf_moose.csv) using R (`ggplot2`) or Python (`matplotlib`).
 
 ---
 
-## Figure 1: Wolf and Moose Population Time Series (1959–2026)
+## Data Inputs (`data/`)
 
-**Target output**: `images/wolf_pack_fig1_population_1959_2026.png` (`1564 × 731 px`, ~200 dpi)
+- [`data/wolf_moose.csv`](../data/wolf_moose.csv): Annual winter wolf and moose census counts (`Year`, `Wolves`, `Moose`), 1980–2019 — used in [`reports/isle_royale.qmd`](../reports/isle_royale.qmd).
+- [`data/population_selected_years.csv`](../data/population_selected_years.csv): Selected winter wolf and moose counts (`year`, `wolves`, `moose`), 1959–2026 — subset of the full 66-year combined series (`dsem` 1959–1979 + NPS 1980–2026, gaps at 2021 and 2025) used in [`reports/wolf_pack_report.qmd`](../reports/wolf_pack_report.qmd).
+- Additional tables: [`data/territory_sizes.csv`](../data/territory_sizes.csv), [`data/winter_travel.csv`](../data/winter_travel.csv), [`data/pack_timeline.csv`](../data/pack_timeline.csv), and [`data/quantitative_values.csv`](../data/quantitative_values.csv).
 
-> **Prompt:**
-> Write a script (R `ggplot2` or Python `matplotlib`) to read the Isle Royale annual winter count CSV (`year`, `wolves`, `moose` from `data/population_selected_years.csv` or the full 1959–2026 series) and generate `images/wolf_pack_fig1_population_1959_2026.png` (`1564 × 731 px`, white background, light gray major gridlines).
+---
+
+## 1. Generalized Dual-Axis Wolf & Moose Time Series
+
+**Target outputs**:
+- `images/wolf_pack_fig1_population_1959_2026.png` (`1564 × 731 px`, ~200 dpi) — full 1959–2026 series (`reports/wolf_pack_report.qmd`)
+- `images/isle_royale_census_1980_2019.png` (`1564 × 731 px`, ~200 dpi) — 1980–2019 census benchmark from `data/wolf_moose.csv` (`reports/isle_royale.qmd`)
+
+> **Generalized Prompt:**
+> Write a script (R `ggplot2` or Python `matplotlib`) to read `<INPUT_CSV>` (`year`/`Year`, `wolves`/`Wolves`, `moose`/`Moose`) and save a dual-axis winter population time series to `<OUTPUT_PNG>` (`1564 × 731 px`, ~200 dpi, white background, light gray major gridlines `#e5e7eb`).
 >
-> - **Title**: `Isle Royale wolves and moose, 1959-2026 (published winter counts)`
-> - **X-axis**: `Year (winter count)`, ticks every 10 years (`1960`–`2020`). Break line segments across missing survey years (`2021` and `2025`) so `2022–2024` is a separate segment and `2026` plots as isolated points.
+> - **Title**: `<TITLE>` (e.g., `Isle Royale wolves and moose, 1959-2026 (published winter counts)` or `Isle Royale wolves and moose, 1980-2019 (empirical census benchmark)`).
+> - **X-axis**: `Year (winter count)`. Break line segments across any missing survey years (such as `2021` and `2025` in the 1959–2026 series) so gaps are not bridged.
 > - **Left Y-axis** (forest green `#2e7d32`): `Moose`, range `0` to `2700`, solid green line with circular markers.
-> - **Right Y-axis** (crimson `#b71c1c`): `Wolves`, range `0` to `60`, solid red line with square markers.
+> - **Right Y-axis** (crimson `#b71c1c`): `Wolves`, range `0` to `60` (scale factor `45` moose per wolf), solid red line with square markers.
 > - **Legend**: upper-left box showing `Moose (left axis)` and `Wolves (right axis)`.
-> - **Event callout annotations** (thin dark gray leader lines, no overlap):
+> - **Event callout annotations** (thin dark gray leader lines, placed without overlapping series or legend; include those within the plotted year span):
 >   - `Canine parvovirus\ncrash 1980-82` → wolves 1980–82
->   - `Severe winter + ticks\nmoose crash 1996` → moose 1996
+>   - `Severe winter + ticks\nmoose crash 1996` (or `1995-97`) → moose 1995–96
 >   - `Old Gray Guy\nimmigrant 1997` → wolves 1997
 >   - `Mine-shaft\ndrownings 2011` → wolves 2011
 >   - `2 wolves\n2016-18` → wolves 2016–18
@@ -34,9 +36,9 @@ Concise prompts for regenerating the figures in [`wolf_pack_report.qmd`](../wolf
 
 ---
 
-## Figure 2: Year-to-Year Log Changes Histogram
+## 2. Year-to-Year Log Changes Histogram
 
-**Target output**: `images/wolf_pack_fig2_yearly_log_changes.png` (`1564 × 578 px`, ~200 dpi)
+**Target output**: `images/wolf_pack_fig2_yearly_log_changes.png` (`1564 × 578 px`, ~200 dpi) — `reports/wolf_pack_report.qmd`
 
 > **Prompt:**
 > Write a script (R `ggplot2` + `patchwork`/`cowplot`, or Python `matplotlib`) to compute consecutive year-to-year log ratios $\ln(N_t / N_{t-1})$ (skipping non-consecutive gaps such as `2020→2022` and `2024→2026`) from the Isle Royale winter count CSV and save a two-panel side-by-side histogram to `images/wolf_pack_fig2_yearly_log_changes.png` (`1564 × 578 px`, white background, light gray gridlines).
@@ -47,7 +49,7 @@ Concise prompts for regenerating the figures in [`wolf_pack_report.qmd`](../wolf
 
 ---
 
-## Optional Companion Figures from Other `data/` CSVs
+## 3. Optional Companion Figures from Other `data/` CSVs
 
 ### Territory Sizes vs. Hex-Grid Assignment
 

@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - reports/wolf_pack_report.qmd
+    - reports/peterson-1977.qmd
+    - reports/isle_royale.qmd
+    - DESIGN.md
+    - logs/draw_figures.md
+    - logs/quarto_pages.md
+  resources:
+    - data/*.csv
+
+website:
+  title: "Isle Royale Wolf–Moose Reports (Peterson 1977)"
+  repo-url: https://github.com/byandell-syseth/peterson1977
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Wolf Pack Report"
+        href: reports/wolf_pack_report.qmd
+      - text: "Peterson (1977) Slides"
+        href: reports/peterson-1977.qmd
+      - text: "Isle Royale Case Study"
+        href: reports/isle_royale.qmd
+      - text: "Design & Logs"
+        menu:
+          - text: "Repository Design Audit"
+            href: DESIGN.md
+          - text: "Figure Generation Prompts"
+            href: logs/draw_figures.md
+          - text: "GitHub Pages Plan"
+            href: logs/quarto_pages.md
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true

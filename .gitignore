@@ -49,11 +49,22 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
-# compiled code 
+# compiled code
 src/*.o
 src/*.so
 src/*.dll
 
+# Quarto website & standalone outputs
+_site/
+.quarto/
+*_files/
+wolf_pack_report.html
+peterson-1977.html
+link_check_report.md
+
 # PDFs for now
+pdfs/
 *.pdf
+
 *.html
+/.quarto/

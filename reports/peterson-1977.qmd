@@ -4,7 +4,7 @@ subtitle: "Concise Summary of Rolf O. Peterson (1977) — NPS Scientific Monogra
 author: "Summary of Peterson (1977), Purdue University / National Park Service"
 format:
   revealjs:
-    theme: [default, custom.scss]
+    theme: [default, ../custom.scss]
     slide-number: true
     show-slide-number: all
     embed-resources: true
@@ -44,10 +44,10 @@ format:
 
 ::: {.columns}
 ::: {.column width="48%"}
-![Location of Isle Royale in Lake Superior (Peterson 1977, Fig. 3).](images/fig03_location_map.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Location of Isle Royale in Lake Superior (Peterson 1977, Fig. 3).](../images/fig03_location_map.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 :::
 ::: {.column width="52%"}
-![Isle Royale landmarks, ridges, bays, and inland lakes (Peterson 1977, Fig. 4).](images/fig04_island_map.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Isle Royale landmarks, ridges, bays, and inland lakes (Peterson 1977, Fig. 4).](../images/fig04_island_map.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 :::
 :::
 
@@ -55,12 +55,12 @@ format:
 
 ::: {.columns}
 ::: {.column width="46%"}
-![Characteristic ridge-and-valley topography of Isle Royale (Fig. 6).](images/fig06_topography.png){style="max-height: 360px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Characteristic ridge-and-valley topography of Isle Royale (Fig. 6).](../images/fig06_topography.png){style="max-height: 360px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 
 - Tilted bedrock strata create parallel ridges and valleys; cool shoreline spruce–fir contrasts with interior hardwoods and old burns.
 :::
 ::: {.column width="54%"}
-![Vegetation map of Isle Royale showing shoreline conifers and 1936/1948 burns (Fig. 15).](images/fig15_vegetation_map.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Vegetation map of Isle Royale showing shoreline conifers and 1936/1948 burns (Fig. 15).](../images/fig15_vegetation_map.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 :::
 :::
 
@@ -70,7 +70,7 @@ format:
 
 ::: {.columns}
 ::: {.column width="46%"}
-![Winter territories of Isle Royale wolf packs, 1971–74 (Peterson 1977, Fig. 58).](images/fig58_wolf_territories.png){style="max-height: 450px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff;"}
+![Winter territories of Isle Royale wolf packs, 1971–74 (Peterson 1977, Fig. 58).](../images/fig58_wolf_territories.png){style="max-height: 450px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff;"}
 :::
 ::: {.column width="54%"}
 ::: {.stat-card}
@@ -121,7 +121,7 @@ Continued rising to 41 (1975) and 44 (1976) with a 3rd Middle Pack; winter food 
 - **Communication & Homesites**: Exclusive territories are maintained via howling and scent-marking; dens (hollow logs, old beaver lodges) and midsummer rendezvous sites support pup rearing (≥13 East Pack pups survived to midwinter, 1972–74).
 :::
 ::: {.column width="46%"}
-![Isle Royale wolves traveling on winter snow (Peterson 1977, Fig. 1).](images/fig01_wolves.png){style="max-height: 410px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Isle Royale wolves traveling on winter snow (Peterson 1977, Fig. 1).](../images/fig01_wolves.png){style="max-height: 410px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 :::
 :::
 
@@ -136,7 +136,7 @@ Continued rising to 41 (1975) and 44 (1976) with a 3rd Middle Pack; winter food 
 - **Abundance & Productivity**: Aerial counts of **818 ± 234** (1972) and **875 ± 260** (1974); ~1:1 adult sex ratio; summer twinning fell from **34% (1959–65)** to **14% (1966–73)**; yearling recruitment **11–13%**.
 :::
 ::: {.column width="48%"}
-![Relative winter distribution of moose in February 1974 (Peterson 1977, Fig. 79).](images/fig79_moose_distribution_1974.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Relative winter distribution of moose in February 1974 (Peterson 1977, Fig. 79).](../images/fig79_moose_distribution_1974.png){style="max-height: 430px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 :::
 :::
 
@@ -187,7 +187,7 @@ Pre-1970 baseline vs. 1970–74 deep-snow era.
 - **Pathology**: Arthritis, jaw necrosis, marrow fat depletion, ticks, and hydatid cysts predispose adults.
 :::
 ::: {.column width="46%"}
-![Moose browsing in winter on Isle Royale (Peterson 1977, Fig. 2).](images/fig02_moose.png){style="max-height: 410px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
+![Moose browsing in winter on Isle Royale (Peterson 1977, Fig. 2).](../images/fig02_moose.png){style="max-height: 410px; width: 100%; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1;"}
 :::
 :::
 

@@ -1,0 +1,40 @@
+---
+title: "Isle Royale Wolf–Moose Reports"
+subtitle: "Rolf O. Peterson (1977) Monograph Summary, Wolf Pack Report (1959–2026), and Structured Datasets"
+---
+
+This site publishes Quarto reports, RevealJS slide summaries, structured CSV datasets, and reproducible figure prompts for the Isle Royale wolf–moose ecosystem.
+
+## Reports & Presentations (`reports/`)
+
+- [**Isle Royale Wolf Pack Report**](reports/wolf_pack_report.qmd) — Long-form synthesis of pack history (1959–2026), territory sizes, composition, winter movement, predation, mortality, environmental shocks, self-organized criticality, and hex-grid modelling options, with a full table of contents and verified external links/DOIs.
+- [**Peterson (1977) Summary Deck**](reports/peterson-1977.qmd) — RevealJS slide summary of Rolf O. Peterson (1977), *Wolf Ecology and Prey Relationships on Isle Royale* (NPS Scientific Monograph No. 11).
+- [**Isle Royale Case Study Guide**](reports/isle_royale.qmd) — Technical case-study notes and 1980–2019 empirical census benchmarks for the `ewing` predator–prey model.
+
+## Structured Data (`data/`)
+
+Downloadable UTF-8 CSV tables extracted from the reports:
+
+| Dataset | Contents |
+| :--- | :--- |
+| [`data/pack_timeline.csv`](data/pack_timeline.csv) | Named wolf packs, events, and island totals (1959–2026) |
+| [`data/territory_sizes.csv`](data/territory_sizes.csv) | 1971–74 West and East Pack winter ranges, hex-cell equivalents, and daily travel |
+| [`data/winter_travel.csv`](data/winter_travel.csv) | Historical winter travel distances (km/day and hex cell widths) |
+| [`data/population_selected_years.csv`](data/population_selected_years.csv) | Selected winter wolf and moose counts (1959–2026) |
+| [`data/quantitative_values.csv`](data/quantitative_values.csv) | Consolidated table of pack, territory, movement, predation, mortality, and environment parameters |
+| [`data/wolf_moose.csv`](data/wolf_moose.csv) | Annual winter wolf and moose counts (1980–2019) |
+
+## Design & Logs
+
+- [**Repository Design Audit**](DESIGN.md) — Architecture archetype, folder layout, and GitHub Pages build boundaries.
+- [**Figure Generation Prompts**](logs/draw_figures.md) — Concise, reusable R (`ggplot2`) / Python (`matplotlib`) prompts to regenerate the report figures from CSV data.
+- [**GitHub Pages Plan**](logs/quarto_pages.md) — Plan for organizing and publishing this repository with Quarto and GitHub Actions.
+
+## Companion `ewing` Documentation
+
+Published guides for the companion [`ewing`](https://byandell-syseth.github.io/ewing/) simulation package:
+
+- [Get Started (Tutorial Vignette)](https://byandell-syseth.github.io/ewing/articles/ewing.html)
+- [Predator–Prey Datasets](https://byandell-syseth.github.io/ewing/articles/datasets.html)
+- [Developer Guide](https://byandell-syseth.github.io/ewing/articles/devel_guide/)
+- [Technical Guide](https://byandell-syseth.github.io/ewing/articles/tech_guide/)
