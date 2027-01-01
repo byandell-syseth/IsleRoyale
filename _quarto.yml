@@ -6,9 +6,13 @@ project:
     - reports/wolf_pack_report.qmd
     - reports/peterson-1977.qmd
     - reports/isle_royale.qmd
+    - watershed/README.md
+    - watershed/royale_python.qmd
+    - watershed/royale_r.qmd
     - DESIGN.md
     - logs/draw_figures.md
     - logs/quarto_pages.md
+    - logs/watershed_merge.md
   resources:
     - data/*.csv
 
@@ -25,6 +29,14 @@ website:
         href: reports/peterson-1977.qmd
       - text: "Isle Royale Case Study"
         href: reports/isle_royale.qmd
+      - text: "Watershed"
+        menu:
+          - text: "Overview & References"
+            href: watershed/README.md
+          - text: "Python Exploration"
+            href: watershed/royale_python.qmd
+          - text: "R Hex-Grid Exploration"
+            href: watershed/royale_r.qmd
       - text: "Design & Logs"
         menu:
           - text: "Repository Design Audit"
@@ -33,6 +45,8 @@ website:
             href: logs/draw_figures.md
           - text: "GitHub Pages Plan"
             href: logs/quarto_pages.md
+          - text: "Watershed Merge Log"
+            href: logs/watershed_merge.md
 
 format:
   html:

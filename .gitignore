@@ -62,9 +62,12 @@ wolf_pack_report.html
 peterson-1977.html
 link_check_report.md
 
-# PDFs for now
+# PDFs & large raw geospatial downloads (local-only)
 pdfs/
 *.pdf
+data/raw/
+*.zip
+*.Rproj
 
 *.html
 /.quarto/

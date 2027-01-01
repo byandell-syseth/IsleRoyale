@@ -11,6 +11,14 @@ This site publishes Quarto reports, RevealJS slide summaries, structured CSV dat
 - [**Peterson (1977) Summary Deck**](reports/peterson-1977.qmd) — RevealJS slide summary of Rolf O. Peterson (1977), *Wolf Ecology and Prey Relationships on Isle Royale* (NPS Scientific Monograph No. 11).
 - [**Isle Royale Case Study Guide**](reports/isle_royale.qmd) — Technical case-study notes and 1980–2019 empirical census benchmarks for the `ewing` predator–prey model.
 
+## Watershed & Hex-Grid Exploration (`watershed/`)
+
+Earlier geospatial and hexagonal-grid exploration migrated from [`byandell-envsys/isleRoyale`](https://github.com/byandell-envsys/isleRoyale) (continued in [`byandell-envsys/watershed`](https://github.com/byandell-envsys/watershed)):
+
+- [**Overview & References**](watershed/README.md) — Curated Isle Royale ethology, NOAA shoreline, and hexagonal-grid references (`HUC`, `EMAP`, `dggridR`, `geohexgrid`, `h3`) with overlay figures.
+- [**Python Watershed Exploration**](watershed/royale_python.qmd) — Extracting the Isle Royale HUC polygon (`041800000101`) and testing `geohexgrid` / `h3`.
+- [**R Hex-Grid Exploration**](watershed/royale_r.qmd) — Hexagonal grid overlays on `data/shapefiles/isleroyale.shp` using `dggridR` and `sf`.
+
 ## Structured Data (`data/`)
 
 Downloadable UTF-8 CSV tables extracted from the reports:
@@ -29,6 +37,7 @@ Downloadable UTF-8 CSV tables extracted from the reports:
 - [**Repository Design Audit**](DESIGN.md) — Architecture archetype, folder layout, and GitHub Pages build boundaries.
 - [**Figure Generation Prompts**](logs/draw_figures.md) — Concise, reusable R (`ggplot2`) / Python (`matplotlib`) prompts to regenerate the report figures from CSV data.
 - [**GitHub Pages Plan**](logs/quarto_pages.md) — Plan for organizing and publishing this repository with Quarto and GitHub Actions.
+- [**Watershed Merge Log**](logs/watershed_merge.md) — Provenance, file mapping, and conflict resolutions for merging `byandell-envsys/isleRoyale` into `watershed/`.
 
 ## Companion `ewing` Documentation
 

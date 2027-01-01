@@ -16,7 +16,11 @@ IsleRoyale/
 │   ├── wolf_pack_report.qmd    # Isle Royale wolf pack report (HTML + TOC)
 │   ├── peterson-1977.qmd       # Peterson (1977) RevealJS slide deck
 │   └── isle_royale.qmd         # Isle Royale ewing case study & census figure
-├── data/                       # Tidy UTF-8 CSV datasets (6 files)
+├── watershed/                  # Earlier hex-grid/watershed exploration (→ byandell-envsys/watershed)
+│   ├── README.md               # Curated ethology & hex-grid references + overlay PNGs
+│   ├── royale_python.qmd       # Python landmapy/geohexgrid/h3 notebook (execute: enabled: false)
+│   └── royale_r.qmd            # R dggridR/sf hex-grid notebook (execute: enabled: false)
+├── data/                       # Tidy UTF-8 CSV datasets (6 files) + shapefiles/ (tracked) + raw/ (gitignored)
 ├── images/                     # Monograph, report, and census PNG figures
 ├── logs/                       # Figure-generation prompts and publishing plan
 ├── pdfs/                       # Local-only source PDFs (gitignored)
@@ -32,7 +36,7 @@ IsleRoyale/
 
 - **Source vs. Build Separation**: Compiled outputs (`_site/`, `.quarto/`, `*_files/`, standalone `*.html`) are gitignored on `main` and built cleanly in GitHub Actions (`.github/workflows/publish.yml`).
 - **GitHub Pages `.nojekyll`**: Created in `_site/.nojekyll` during the CI build so Quarto static assets and RevealJS libraries serve without Jekyll interference.
-- **Source PDF Boundary**: Large reference PDFs (`pdfs/peterson-1977.pdf`, `pdfs/wolf_pack_report.pdf`) remain local-only via `pdfs/` and `*.pdf` in `.gitignore` and are never committed or published.
+- **Source PDF & Raw Geospatial Boundary**: Large reference PDFs (`pdfs/peterson-1977.pdf`, `pdfs/wolf_pack_report.pdf`) and raw NOAA shoreline downloads (`data/raw/N45W090*`) remain local-only via `.gitignore` and are never committed or published. The extracted Isle Royale polygon (`data/shapefiles/isleroyale.*`, ~148 KB) is tracked for reproducibility.
 - **Static Data Resources**: `data/*.csv` is declared in `_quarto.yml` (`project: resources:`) so downloadable CSV links resolve on the published site.
 
 ## AI & `.agents` Metadata Fit
